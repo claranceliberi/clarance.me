@@ -676,9 +676,9 @@
   integrity sha512-yhuz23NKEcBDTHmGz/ULrXlGnbHenO+xZmVwuBkuqHUkqvaZ5TAA0kAgcRy4Wyo5dIBdkIf57UXX8/c9UlMLJg==
 
 "@iconify-json/tabler@^1.1.121":
-  version "1.1.121"
-  resolved "https://registry.yarnpkg.com/@iconify-json/tabler/-/tabler-1.1.121.tgz#eeaf57ba307b8ad7144c8281271ac6633433d166"
-  integrity sha512-XZN+uEi2H6UNCltd0WPTrirKZNsByZeKofA4wmmUadsd5NZDfk+2Jw8neT6umeHZcuXzCRnlQ+fFMtFRMqiPIQ==
+  version "1.2.56"
+  resolved "https://registry.yarnpkg.com/@iconify-json/tabler/-/tabler-1.2.56.tgz#e032f76f9ca95f103d4ecfdfffb1feea6217a495"
+  integrity sha512-E0RIJIX1f7TuKeRgKUSqG9M5hKB6nVuF6EIwscz06O6dyI3RKYgR22jnKKC8jlXMbcy0ZsLSLZPDYQ568oQuKQ==
   dependencies:
     "@iconify/types" "*"
 
